@@ -291,10 +291,6 @@ This project serves as an interdisciplinary learning tool bridging:
 
 MIT License - feel free to use for educational purposes
 
-## 👤 Author
-
-**Aditya**  
-GitHub: [@02Aditya2323](https://github.com/02Aditya2323)
 
 ---
 
